@@ -1,0 +1,1 @@
+**cell line:** a cell culture developed from a single cell and therefore consisting of cells with a uniform genetic makeup.
